@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hospital Angeles Acoxpa</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  font-family:Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+  background:#f5f7fa;
+  color:#222;
+}
+
+/* HEADER */
+header{
+  position:sticky;
+  top:0;
+  background:#1e3a8a;
+  padding:15px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{color:white;font-size:1.8rem;font-weight:bold;}
+
+nav a{
+  color:white;
+  margin-left:20px;
+  text-decoration:none;
+  font-weight:600;
+}
+
+/* HERO */
+.hero{
+  margin:20px;
+  height:420px;
+  border-radius:15px;
+  background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+  url('img/imagen.jpg') center/cover;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:white;
+}
+
+.hero h1{font-size:3rem;}
+.hero p{margin-top:10px;font-size:1.2rem;}
+
+/* CONTACT BAR */
+.contact-bar{
+  background:#e0e7ff;
+  margin:20px;
+  padding:15px;
+  border-left:5px solid #1e3a8a;
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  font-weight:600;
+}
+
+/* SECCIONES */
+section{padding:60px 40px;}
+
+h2{
+  text-align:center;
+  margin-bottom:30px;
+  color:#1e3a8a;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+  align-items:stretch;
+}
+
+/* CARD */
+.card{
+  background:white;
+  border-radius:12px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  overflow:hidden;
+  transition:0.3s;
+  display:flex;
+  flex-direction:column;
+  height:100%;
+}
+
+.card:hover{transform:translateY(-5px);}
+
+/* IMÁGENES IGUALES */
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+/* CONTENIDO */
+.card-content{
+  padding:15px;
+  flex-grow:1;
+  display:flex;
+  align-items:flex-start;
+}
+
+.card-content h3{
+  color:#1e3a8a;
+  margin-bottom:8px;
+}
+
+/* FORMULARIO */
+.form{
+  max-width:600px;
+  margin:auto;
+  background:white;
+  padding:30px;
+  border-radius:12px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.form input,.form textarea{
+  width:100%;
+  padding:10px;
+  margin:10px 0;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+
+.form button{
+  background:#1e3a8a;
+  color:white;
+  border:none;
+  padding:12px;
+  width:100%;
+  border-radius:8px;
+}
+
+/* DOCTORES */
+.doctor img{
+  width:95px;
+  height:95px;
+  border-radius:50%;
+  margin:auto;
+  display:block;
+  object-fit:cover;
+}
+
+/* FOOTER */
+footer{
+  background:#1e3a8a;
+  color:white;
+  text-align:center;
+  padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Hospital Angeles Acoxpa</div>
+<nav>
+<a href="#">Inicio</a>
+<a href="#">Servicios</a>
+<a href="#">Especialidades</a>
+<a href="#">Pacientes</a>
+<a href="#">Contacto</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Bienvenido a Hospital Angeles Acoxpa</h1>
+<p>Tu salud es nuestra prioridad</p>
+</div>
+</section>
+
+<div class="contact-bar">
+<span>📍 Calzada Acoxpa 430, CDMX</span>
+<span>📞 +52 5556795000</span>
+<span style="color:red;">Urgencias: +52 5575899578</span>
+<span>🕐 24/7</span>
+</div>
+
+<!-- ESPECIALIDADES -->
+<section>
+<h2>Especialidades</h2>
+<div class="grid">
+
+<div class="card">
+<img src="img/cardiologia.jpg">
+<div class="card-content"><h3>Cardiología</h3></div>
+</div>
+
+<div class="card">
+<img src="img/Doctora-pediatra.webp">
+<div class="card-content"><h3>Pediatría</h3></div>
+</div>
+
+<div class="card">
+<img src="img/neurologia.jpg">
+<div class="card-content"><h3>Neurología</h3></div>
+</div>
+
+<div class="card">
+<img src="img/ginecologa.webp">
+<div class="card-content"><h3>Ginecología</h3></div>
+</div>
+
+</div>
+</section>
+
+<!-- FORMULARIO -->
+<section>
+<h2>Formulario de Pacientes</h2>
+<div class="form">
+<input type="text" placeholder="Nombre completo">
+<input type="email" placeholder="Correo">
+<input type="tel" placeholder="Teléfono">
+<textarea placeholder="Describe tus síntomas"></textarea>
+<button>Enviar</button>
+</div>
+</section>
+
+<!-- SERVICIOS -->
+<section>
+<h2>Servicios</h2>
+<div class="grid">
+
+<div class="card">
+<img src="img/URGENCIAS.jpg">
+<div class="card-content"><h3>Área de Urgencias</h3></div>
+</div>
+
+<div class="card">
+<img src="img/images.jpg">
+<div class="card-content"><h3>Hospitalización</h3></div>
+</div>
+
+<div class="card">
+<img src="img/cirugia .jpg">
+<div class="card-content"><h3>Cirugías</h3></div>
+</div>
+
+</div>
+</section>
+
+<!-- DOCTORES -->
+<section>
+<h2>Nuestro Equipo Médico</h2>
+<div class="grid">
+
+<div class="card doctor">
+<img src="img/dosctor.jpg">
+<div class="card-content"><h3>Dr. Juan Pérez</h3></div>
+</div>
+
+<div class="card doctor">
+<img src="img/doctora.jpg">
+<div class="card-content"><h3>Dra. María López</h3></div>
+</div>
+
+</div>
+</section>
+
+<footer>
+© 2026 Hospital Angeles Acoxpa
+</footer>
+
+</body>
+</html>
